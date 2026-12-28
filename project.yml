@@ -1,0 +1,64 @@
+name: CameraTorch
+options:
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    ARCHS: arm64e
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    ENABLE_BITCODE: NO
+
+targets:
+  CameraTorch:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/App
+      - path: Vendor/terminus
+        excludes:
+          - resources/**
+      - path: Sources/Access/camera_torch_bridge.m
+    settings:
+      base:
+        PRODUCT_NAME: CameraTorch
+        PRODUCT_BUNDLE_IDENTIFIER: com.hitori.cameratorch
+        INFOPLIST_FILE: Sources/App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Sources/App/CameraTorch.entitlements
+        SWIFT_OBJC_BRIDGING_HEADER: Sources/App/Bridge.h
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
+        GENERATE_INFOPLIST_FILE: NO
+        HEADER_SEARCH_PATHS:
+          - $(SRCROOT)/Vendor
+          - $(SRCROOT)/Vendor/terminus/krw
+          - $(SRCROOT)/Vendor/terminus/kaslr
+          - $(SRCROOT)/Vendor/terminus/kpf
+          - $(SRCROOT)/Vendor/terminus/third_party/libgrabkernel2/include
+          - $(SRCROOT)/Vendor/terminus/third_party/partial/include
+        OTHER_LDFLAGS:
+          - -Wl,-no_compact_unwind
+          - -Wl,-sectcreate,__HWX,__read,$(SRCROOT)/Vendor/terminus/resources/read_template.hwx
+          - -Wl,-sectcreate,__HWX,__read_h12,$(SRCROOT)/Vendor/terminus/resources/read_h12_template.hwx
+          - -Wl,-sectcreate,__HWX,__write_max,$(SRCROOT)/Vendor/terminus/resources/write_max_template.hwx
+          - -Wl,-sectcreate,__HWX,__write_exact6,$(SRCROOT)/Vendor/terminus/resources/write_exact6_template.hwx
+          - -Wl,-sectcreate,__HWX,__zero,$(SRCROOT)/Vendor/terminus/resources/zero_template.hwx
+          - -Wl,-sectcreate,__HWX,__zero_h12,$(SRCROOT)/Vendor/terminus/resources/zero_h12_template.hwx
+          - -Wl,-sectcreate,__HWX,__zero_h18,$(SRCROOT)/Vendor/terminus/resources/zero_h18_template.hwx
+          - -lcompression
+          - -lz
+
+schemes:
+  CameraTorch:
+    build:
+      targets:
+        CameraTorch: all

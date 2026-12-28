@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0643FA5570178EE1CAB6C390 /* krw_api.m in Sources */ = {isa = PBXBuildFile; fileRef = 1017DE6524DBA556EB90F358 /* krw_api.m */; };
+		188AFB1F8E1CA743E4B1E2D3 /* CameraTorchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3ABEDF37A79FA0722F65BBD /* CameraTorchView.swift */; };
+		19ECA1515B6E8E5A4164C8A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7CB3F0A09E892D544D8F8136 /* Assets.xcassets */; };
+		1BEE24AE8662634EFC157321 /* duo_milestone.m in Sources */ = {isa = PBXBuildFile; fileRef = EAC4DBC7A75D40669B31196F /* duo_milestone.m */; };
+		1F8D88C012E1966DBFFE3C36 /* wake_fade.inc in Resources */ = {isa = PBXBuildFile; fileRef = CCEEFC84B4A92AC80F7B10BE /* wake_fade.inc */; };
+		23754E2FD55188E1E6CA1A62 /* libkrw_conformance.m in Sources */ = {isa = PBXBuildFile; fileRef = 5F2ED4A7336F061A9F51501C /* libkrw_conformance.m */; };
+		42F726526F9F357FC324F581 /* transport.m in Sources */ = {isa = PBXBuildFile; fileRef = 395D95E2EF0851C68C9BD7E9 /* transport.m */; };
+		435AA1B1C7DAC657AD2CA038 /* PROVENANCE.md in Resources */ = {isa = PBXBuildFile; fileRef = 98907A32A3157E32C97B99EF /* PROVENANCE.md */; };
+		4E353CA3FB7E16514375D249 /* appledb.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F1A6F852773717E88519FD1 /* appledb.m */; };
+		51CF3062552F63CFEF74B86E /* sandbox_token.m in Sources */ = {isa = PBXBuildFile; fileRef = 5D0CC6B7EBC7E442D2A5777F /* sandbox_token.m */; };
+		559AB7CFEBDD26CED4FA5FAA /* duo_worker_io.m in Sources */ = {isa = PBXBuildFile; fileRef = 221B34F3E2874EABC411B180 /* duo_worker_io.m */; };
+		5CC8F9399008601998439713 /* utils.m in Sources */ = {isa = PBXBuildFile; fileRef = C7FB863060F10BBEC35A337B /* utils.m */; };
+		60322BFCDDA527FFDE1B8DFC /* leak.c in Sources */ = {isa = PBXBuildFile; fileRef = 7A3DF249FBF4187DC97C0BD3 /* leak.c */; };
+		621D3726956965396D535144 /* kpf.c in Sources */ = {isa = PBXBuildFile; fileRef = F821E2B9E98F9214F2CE3662 /* kpf.c */; };
+		62C9F4B4906159A284181E26 /* krw.m in Sources */ = {isa = PBXBuildFile; fileRef = F19464DC1FAF671BE94E4308 /* krw.m */; };
+		686133339EB06BF475DDF688 /* camera_flashlight.inc in Resources */ = {isa = PBXBuildFile; fileRef = A7AFF812E2288668AB9BC23C /* camera_flashlight.inc */; };
+		6E8DC306432530E946832FB9 /* CameraTorchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E437131C2CDFEA6C0613CB /* CameraTorchApp.swift */; };
+		9F8D91758DAAF564FA4ED46A /* target_profile.m in Sources */ = {isa = PBXBuildFile; fileRef = 68A21A9E8CB84C412363673D /* target_profile.m */; };
+		A214B53C8A5F82FCA4A48793 /* LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 68C782D41A5629508D6B4551 /* LICENSE.txt */; };
+		A2A9E98B96CCD658FF28EDD3 /* camera_torch_bridge.m in Sources */ = {isa = PBXBuildFile; fileRef = E0CBC0DDCD68962827C390CE /* camera_torch_bridge.m */; };
+		A6B260FA3842CCD0AAFB0D96 /* hwx_layout.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D2C75AD38469AE5A18A1594 /* hwx_layout.m */; };
+		BA76E5EB3D70E358E8CC11D5 /* grabkernel.m in Sources */ = {isa = PBXBuildFile; fileRef = 21599475F67D1A78DBE92F3A /* grabkernel.m */; };
+		FB315BC59BAAF5539F67EB29 /* partial.m in Sources */ = {isa = PBXBuildFile; fileRef = B2C229CFB0C1F460147E0C29 /* partial.m */; };
+		FB6B35E2B46201D8E90E13C3 /* kaslr_slide.c in Sources */ = {isa = PBXBuildFile; fileRef = 56B438AFD5ABCE8A031A87DD /* kaslr_slide.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01A7E2950861B1AD8F6C58D0 /* duo_worker_io.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = duo_worker_io.h; sourceTree = "<group>"; };
+		06A1FB94F81B351871876F3E /* CameraTorch.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CameraTorch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BAC19F0CB62CB7888C26BA3 /* offsets_24a94425.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = offsets_24a94425.h; sourceTree = "<group>"; };
+		0F1A6F852773717E88519FD1 /* appledb.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = appledb.m; sourceTree = "<group>"; };
+		1017DE6524DBA556EB90F358 /* krw_api.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = krw_api.m; sourceTree = "<group>"; };
+		10EDD8FC7BD3BB8D180E04E0 /* target_profile.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = target_profile.h; sourceTree = "<group>"; };
+		12A1F0AE999EFEA454D9F906 /* CameraTorch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CameraTorch.entitlements; sourceTree = "<group>"; };
+		1337B047223F45061537FAB2 /* libkrw_conformance.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = libkrw_conformance.h; sourceTree = "<group>"; };
+		1D2C75AD38469AE5A18A1594 /* hwx_layout.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = hwx_layout.m; sourceTree = "<group>"; };
+		21599475F67D1A78DBE92F3A /* grabkernel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = grabkernel.m; sourceTree = "<group>"; };
+		221B34F3E2874EABC411B180 /* duo_worker_io.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = duo_worker_io.m; sourceTree = "<group>"; };
+		27E437131C2CDFEA6C0613CB /* CameraTorchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTorchApp.swift; sourceTree = "<group>"; };
+		30BE7EFCCEE7715B1552A20F /* partial_private.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = partial_private.h; sourceTree = "<group>"; };
+		3459F53A0E52F7F8B36EAF7B /* krw.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = krw.h; sourceTree = "<group>"; };
+		35B477A8D7B752D6A0699588 /* appledb.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = appledb.h; sourceTree = "<group>"; };
+		395D95E2EF0851C68C9BD7E9 /* transport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = transport.m; sourceTree = "<group>"; };
+		4307085EE78B377E2B84380D /* hwx_layout.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = hwx_layout.h; sourceTree = "<group>"; };
+		56B438AFD5ABCE8A031A87DD /* kaslr_slide.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = kaslr_slide.c; sourceTree = "<group>"; };
+		5D0CC6B7EBC7E442D2A5777F /* sandbox_token.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = sandbox_token.m; sourceTree = "<group>"; };
+		5F2ED4A7336F061A9F51501C /* libkrw_conformance.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = libkrw_conformance.m; sourceTree = "<group>"; };
+		65081EC6818BAE40F9D4833C /* krw_internal.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = krw_internal.h; sourceTree = "<group>"; };
+		68A21A9E8CB84C412363673D /* target_profile.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = target_profile.m; sourceTree = "<group>"; };
+		68C782D41A5629508D6B4551 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		69DC207895FF91DF328ADCAE /* transport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = transport.h; sourceTree = "<group>"; };
+		7A3DF249FBF4187DC97C0BD3 /* leak.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = leak.c; sourceTree = "<group>"; };
+		7CB3F0A09E892D544D8F8136 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		88C298BDA5ED6BE384E06F24 /* kpf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = kpf.h; sourceTree = "<group>"; };
+		933860854DB86DFEDE7F0024 /* grabkernel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = grabkernel.h; sourceTree = "<group>"; };
+		943281EAAC4FD83D6D902453 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		96D7CD8A55C038C4A0746E40 /* kaslr_slide.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = kaslr_slide.h; sourceTree = "<group>"; };
+		98907A32A3157E32C97B99EF /* PROVENANCE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = PROVENANCE.md; sourceTree = "<group>"; };
+		A75F299733D89D8E2FA05E5F /* duo_milestone.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = duo_milestone.h; sourceTree = "<group>"; };
+		A7AFF812E2288668AB9BC23C /* camera_flashlight.inc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.pascal; path = camera_flashlight.inc; sourceTree = "<group>"; };
+		AB1260D0E69A2FC4F41F26EE /* utils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = utils.h; sourceTree = "<group>"; };
+		B2C229CFB0C1F460147E0C29 /* partial.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = partial.m; sourceTree = "<group>"; };
+		BF80B5C336DB129709E7810C /* partial.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = partial.h; sourceTree = "<group>"; };
+		C7FB863060F10BBEC35A337B /* utils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = utils.m; sourceTree = "<group>"; };
+		C9DA92F9E7A9048626172A60 /* leak.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = leak.h; sourceTree = "<group>"; };
+		CBC8F88A2BA88257608791CF /* kaslr_log.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = kaslr_log.h; sourceTree = "<group>"; };
+		CCEEFC84B4A92AC80F7B10BE /* wake_fade.inc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.pascal; path = wake_fade.inc; sourceTree = "<group>"; };
+		CF1F004D8F76A296DB5168B1 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		D0D9A7143EB18C522ED0D0FB /* sandbox_token.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sandbox_token.h; sourceTree = "<group>"; };
+		D3ABEDF37A79FA0722F65BBD /* CameraTorchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTorchView.swift; sourceTree = "<group>"; };
+		E0CBC0DDCD68962827C390CE /* camera_torch_bridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = camera_torch_bridge.m; sourceTree = "<group>"; };
+		E2A9EAC2EE1409B05073ED4A /* Bridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Bridge.h; sourceTree = "<group>"; };
+		E30962E7B47A785CAF349BC6 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		EAC4DBC7A75D40669B31196F /* duo_milestone.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = duo_milestone.m; sourceTree = "<group>"; };
+		F19464DC1FAF671BE94E4308 /* krw.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = krw.m; sourceTree = "<group>"; };
+		F821E2B9E98F9214F2CE3662 /* kpf.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = kpf.c; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1437747C006BEE0B402745B1 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E4A88104751A0C48A28EAD37 /* Access */,
+				7E82BB6E9BC7F033013CD262 /* App */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		14A8A3A245331802A84308BC /* libgrabkernel2 */ = {
+			isa = PBXGroup;
+			children = (
+				E30962E7B47A785CAF349BC6 /* LICENSE */,
+				7289166761E98CD5066D3E2D /* include */,
+				FE6E4DBF6A178E4CC15D879B /* src */,
+			);
+			path = libgrabkernel2;
+			sourceTree = "<group>";
+		};
+		1B0EAAF8BA082BE723BADCB7 = {
+			isa = PBXGroup;
+			children = (
+				1437747C006BEE0B402745B1 /* Sources */,
+				644A4ADA29B14E59D62B06E7 /* Vendor */,
+				D1BD3F0EA6E3EA48994CEAC0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3953635EB262C6F8ED2CFB8B /* third_party */ = {
+			isa = PBXGroup;
+			children = (
+				14A8A3A245331802A84308BC /* libgrabkernel2 */,
+				C962458E208D74814D41010C /* partial */,
+			);
+			path = third_party;
+			sourceTree = "<group>";
+		};
+		43BAF4D5B7769B6A4A843CFC /* src */ = {
+			isa = PBXGroup;
+			children = (
+				B2C229CFB0C1F460147E0C29 /* partial.m */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+		644A4ADA29B14E59D62B06E7 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				BB4D6C20E5E9D50CECA6F6F2 /* terminus */,
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		6BD46BDF4853FE3428A18BA3 /* kaslr */ = {
+			isa = PBXGroup;
+			children = (
+				CBC8F88A2BA88257608791CF /* kaslr_log.h */,
+				56B438AFD5ABCE8A031A87DD /* kaslr_slide.c */,
+				96D7CD8A55C038C4A0746E40 /* kaslr_slide.h */,
+				7A3DF249FBF4187DC97C0BD3 /* leak.c */,
+				C9DA92F9E7A9048626172A60 /* leak.h */,
+			);
+			path = kaslr;
+			sourceTree = "<group>";
+		};
+		7289166761E98CD5066D3E2D /* include */ = {
+			isa = PBXGroup;
+			children = (
+				35B477A8D7B752D6A0699588 /* appledb.h */,
+				933860854DB86DFEDE7F0024 /* grabkernel.h */,
+				AB1260D0E69A2FC4F41F26EE /* utils.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		7814A12A096ECCDB13F301C7 /* kpf */ = {
+			isa = PBXGroup;
+			children = (
+				F821E2B9E98F9214F2CE3662 /* kpf.c */,
+				88C298BDA5ED6BE384E06F24 /* kpf.h */,
+			);
+			path = kpf;
+			sourceTree = "<group>";
+		};
+		7E82BB6E9BC7F033013CD262 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7CB3F0A09E892D544D8F8136 /* Assets.xcassets */,
+				E2A9EAC2EE1409B05073ED4A /* Bridge.h */,
+				12A1F0AE999EFEA454D9F906 /* CameraTorch.entitlements */,
+				27E437131C2CDFEA6C0613CB /* CameraTorchApp.swift */,
+				D3ABEDF37A79FA0722F65BBD /* CameraTorchView.swift */,
+				943281EAAC4FD83D6D902453 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		874AB37B6651F17639EB3A11 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				30BE7EFCCEE7715B1552A20F /* partial_private.h */,
+				BF80B5C336DB129709E7810C /* partial.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		A74830681FDB169A27D4E36E /* krw */ = {
+			isa = PBXGroup;
+			children = (
+				4307085EE78B377E2B84380D /* hwx_layout.h */,
+				1D2C75AD38469AE5A18A1594 /* hwx_layout.m */,
+				1017DE6524DBA556EB90F358 /* krw_api.m */,
+				65081EC6818BAE40F9D4833C /* krw_internal.h */,
+				3459F53A0E52F7F8B36EAF7B /* krw.h */,
+				F19464DC1FAF671BE94E4308 /* krw.m */,
+				1337B047223F45061537FAB2 /* libkrw_conformance.h */,
+				5F2ED4A7336F061A9F51501C /* libkrw_conformance.m */,
+				D0D9A7143EB18C522ED0D0FB /* sandbox_token.h */,
+				5D0CC6B7EBC7E442D2A5777F /* sandbox_token.m */,
+				10EDD8FC7BD3BB8D180E04E0 /* target_profile.h */,
+				68A21A9E8CB84C412363673D /* target_profile.m */,
+				69DC207895FF91DF328ADCAE /* transport.h */,
+				395D95E2EF0851C68C9BD7E9 /* transport.m */,
+			);
+			path = krw;
+			sourceTree = "<group>";
+		};
+		B529FEC9A13033790FF01B7A /* remote */ = {
+			isa = PBXGroup;
+			children = (
+				A7AFF812E2288668AB9BC23C /* camera_flashlight.inc */,
+				A75F299733D89D8E2FA05E5F /* duo_milestone.h */,
+				EAC4DBC7A75D40669B31196F /* duo_milestone.m */,
+				01A7E2950861B1AD8F6C58D0 /* duo_worker_io.h */,
+				221B34F3E2874EABC411B180 /* duo_worker_io.m */,
+				0BAC19F0CB62CB7888C26BA3 /* offsets_24a94425.h */,
+				98907A32A3157E32C97B99EF /* PROVENANCE.md */,
+				CCEEFC84B4A92AC80F7B10BE /* wake_fade.inc */,
+			);
+			path = remote;
+			sourceTree = "<group>";
+		};
+		BB4D6C20E5E9D50CECA6F6F2 /* terminus */ = {
+			isa = PBXGroup;
+			children = (
+				68C782D41A5629508D6B4551 /* LICENSE.txt */,
+				6BD46BDF4853FE3428A18BA3 /* kaslr */,
+				7814A12A096ECCDB13F301C7 /* kpf */,
+				A74830681FDB169A27D4E36E /* krw */,
+				B529FEC9A13033790FF01B7A /* remote */,
+				3953635EB262C6F8ED2CFB8B /* third_party */,
+			);
+			path = terminus;
+			sourceTree = "<group>";
+		};
+		C962458E208D74814D41010C /* partial */ = {
+			isa = PBXGroup;
+			children = (
+				CF1F004D8F76A296DB5168B1 /* LICENSE */,
+				874AB37B6651F17639EB3A11 /* include */,
+				43BAF4D5B7769B6A4A843CFC /* src */,
+			);
+			path = partial;
+			sourceTree = "<group>";
+		};
+		D1BD3F0EA6E3EA48994CEAC0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				06A1FB94F81B351871876F3E /* CameraTorch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4A88104751A0C48A28EAD37 /* Access */ = {
+			isa = PBXGroup;
+			children = (
+				E0CBC0DDCD68962827C390CE /* camera_torch_bridge.m */,
+			);
+			path = Access;
+			sourceTree = "<group>";
+		};
+		FE6E4DBF6A178E4CC15D879B /* src */ = {
+			isa = PBXGroup;
+			children = (
+				0F1A6F852773717E88519FD1 /* appledb.m */,
+				21599475F67D1A78DBE92F3A /* grabkernel.m */,
+				C7FB863060F10BBEC35A337B /* utils.m */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		222C5A51021C2A9F2351C7D2 /* CameraTorch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57239E34DE6C31B4E3D126BD /* Build configuration list for PBXNativeTarget "CameraTorch" */;
+			buildPhases = (
+				25A9073B55311247E392EA45 /* Sources */,
+				710FBBC5CBD7D9D11257571E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CameraTorch;
+			packageProductDependencies = (
+			);
+			productName = CameraTorch;
+			productReference = 06A1FB94F81B351871876F3E /* CameraTorch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		299272105A8979DF756068E0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					222C5A51021C2A9F2351C7D2 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 609AF16EA78F5C350DC3C0CA /* Build configuration list for PBXProject "CameraTorch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1B0EAAF8BA082BE723BADCB7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D1BD3F0EA6E3EA48994CEAC0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				222C5A51021C2A9F2351C7D2 /* CameraTorch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		710FBBC5CBD7D9D11257571E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19ECA1515B6E8E5A4164C8A1 /* Assets.xcassets in Resources */,
+				A214B53C8A5F82FCA4A48793 /* LICENSE.txt in Resources */,
+				435AA1B1C7DAC657AD2CA038 /* PROVENANCE.md in Resources */,
+				686133339EB06BF475DDF688 /* camera_flashlight.inc in Resources */,
+				1F8D88C012E1966DBFFE3C36 /* wake_fade.inc in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25A9073B55311247E392EA45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E8DC306432530E946832FB9 /* CameraTorchApp.swift in Sources */,
+				188AFB1F8E1CA743E4B1E2D3 /* CameraTorchView.swift in Sources */,
+				4E353CA3FB7E16514375D249 /* appledb.m in Sources */,
+				A2A9E98B96CCD658FF28EDD3 /* camera_torch_bridge.m in Sources */,
+				1BEE24AE8662634EFC157321 /* duo_milestone.m in Sources */,
+				559AB7CFEBDD26CED4FA5FAA /* duo_worker_io.m in Sources */,
+				BA76E5EB3D70E358E8CC11D5 /* grabkernel.m in Sources */,
+				A6B260FA3842CCD0AAFB0D96 /* hwx_layout.m in Sources */,
+				FB6B35E2B46201D8E90E13C3 /* kaslr_slide.c in Sources */,
+				621D3726956965396D535144 /* kpf.c in Sources */,
+				62C9F4B4906159A284181E26 /* krw.m in Sources */,
+				0643FA5570178EE1CAB6C390 /* krw_api.m in Sources */,
+				60322BFCDDA527FFDE1B8DFC /* leak.c in Sources */,
+				23754E2FD55188E1E6CA1A62 /* libkrw_conformance.m in Sources */,
+				FB315BC59BAAF5539F67EB29 /* partial.m in Sources */,
+				51CF3062552F63CFEF74B86E /* sandbox_token.m in Sources */,
+				9F8D91758DAAF564FA4ED46A /* target_profile.m in Sources */,
+				42F726526F9F357FC324F581 /* transport.m in Sources */,
+				5CC8F9399008601998439713 /* utils.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0421B43F2B599BD61D8E466E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/CameraTorch.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Vendor",
+					"$(SRCROOT)/Vendor/terminus/krw",
+					"$(SRCROOT)/Vendor/terminus/kaslr",
+					"$(SRCROOT)/Vendor/terminus/kpf",
+					"$(SRCROOT)/Vendor/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/Vendor/terminus/third_party/partial/include",
+				);
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-Wl,-no_compact_unwind",
+					"-Wl,-sectcreate,__HWX,__read,$(SRCROOT)/Vendor/terminus/resources/read_template.hwx",
+					"-Wl,-sectcreate,__HWX,__read_h12,$(SRCROOT)/Vendor/terminus/resources/read_h12_template.hwx",
+					"-Wl,-sectcreate,__HWX,__write_max,$(SRCROOT)/Vendor/terminus/resources/write_max_template.hwx",
+					"-Wl,-sectcreate,__HWX,__write_exact6,$(SRCROOT)/Vendor/terminus/resources/write_exact6_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero,$(SRCROOT)/Vendor/terminus/resources/zero_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero_h12,$(SRCROOT)/Vendor/terminus/resources/zero_h12_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero_h18,$(SRCROOT)/Vendor/terminus/resources/zero_h18_template.hwx",
+					"-lcompression",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hitori.cameratorch;
+				PRODUCT_NAME = CameraTorch;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/App/Bridge.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		233D49347762075CEB715833 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64e;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		85FB52FAC32991664C9ACEB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64e;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E50A43476470D0B6BC464FE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/App/CameraTorch.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Vendor",
+					"$(SRCROOT)/Vendor/terminus/krw",
+					"$(SRCROOT)/Vendor/terminus/kaslr",
+					"$(SRCROOT)/Vendor/terminus/kpf",
+					"$(SRCROOT)/Vendor/terminus/third_party/libgrabkernel2/include",
+					"$(SRCROOT)/Vendor/terminus/third_party/partial/include",
+				);
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"-Wl,-no_compact_unwind",
+					"-Wl,-sectcreate,__HWX,__read,$(SRCROOT)/Vendor/terminus/resources/read_template.hwx",
+					"-Wl,-sectcreate,__HWX,__read_h12,$(SRCROOT)/Vendor/terminus/resources/read_h12_template.hwx",
+					"-Wl,-sectcreate,__HWX,__write_max,$(SRCROOT)/Vendor/terminus/resources/write_max_template.hwx",
+					"-Wl,-sectcreate,__HWX,__write_exact6,$(SRCROOT)/Vendor/terminus/resources/write_exact6_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero,$(SRCROOT)/Vendor/terminus/resources/zero_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero_h12,$(SRCROOT)/Vendor/terminus/resources/zero_h12_template.hwx",
+					"-Wl,-sectcreate,__HWX,__zero_h18,$(SRCROOT)/Vendor/terminus/resources/zero_h18_template.hwx",
+					"-lcompression",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hitori.cameratorch;
+				PRODUCT_NAME = CameraTorch;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Sources/App/Bridge.h;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		57239E34DE6C31B4E3D126BD /* Build configuration list for PBXNativeTarget "CameraTorch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E50A43476470D0B6BC464FE3 /* Debug */,
+				0421B43F2B599BD61D8E466E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		609AF16EA78F5C350DC3C0CA /* Build configuration list for PBXProject "CameraTorch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				233D49347762075CEB715833 /* Debug */,
+				85FB52FAC32991664C9ACEB2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 299272105A8979DF756068E0 /* Project object */;
+}
