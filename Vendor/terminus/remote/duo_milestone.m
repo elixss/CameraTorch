@@ -9211,6 +9211,7 @@ static BOOL RCDuoDragEqual(RCDuoDragCallContext *context, uint64_t a,
     return YES;
 }
 
+extern const void *_dyld_get_shared_cache_range(size_t *length);
 #include "wake_fade.inc"
 #include "camera_flashlight.inc"
 

@@ -3,7 +3,26 @@
 import SwiftUI
 import UIKit
 
+/// How the user wants Camera Control to behave. iOS itself counts the clicks
+/// and launches the app, so the choice takes effect in iOS Settings; the
+/// flashlight link is the same for both.
+enum ClickSetup: String, CaseIterable, Identifiable {
+    case flashlightOnly
+    case flashlightAndApp
+
+    var id: Self { self }
+
+    var title: String {
+        switch self {
+        case .flashlightOnly: return "Flashlight only"
+        case .flashlightAndApp: return "Flashlight + app"
+        }
+    }
+}
+
 struct CameraTorchView: View {
+    @Environment(\.openURL) private var openURL
+    @AppStorage("clickSetup") private var setup = ClickSetup.flashlightOnly
     @State private var activating = false
     @State private var linked = false
     @State private var needsRestart = false
@@ -23,7 +42,7 @@ struct CameraTorchView: View {
                             .background(.secondary.opacity(0.13), in: RoundedRectangle(cornerRadius: 18))
                         Text("Camera Control, meet Flashlight.")
                             .font(.title2.bold())
-                        Text("Press Camera Control to toggle the native flashlight, even while locked. Camera and Shortcuts stay closed.")
+                        Text("Press Camera Control to toggle the native flashlight, even while locked. A double click can still open an app.")
                             .foregroundStyle(.secondary)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -31,9 +50,36 @@ struct CameraTorchView: View {
                 }
 
                 Section {
-                    Label("Set Camera Control to None and Single Click in Settings", systemImage: "gearshape.fill")
+                    Picker("Behavior", selection: $setup) {
+                        ForEach(ClickSetup.allCases) { Text($0.title).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    LabeledContent("Single click", value: "Flashlight")
+                    if setup == .flashlightAndApp {
+                        LabeledContent("Double click", value: "App from Settings")
+                    }
                 } header: {
-                    Text("Before activating")
+                    Text("Camera Control")
+                } footer: {
+                    if setup == .flashlightAndApp {
+                        Text("The flashlight waits about half a second for a second click. A double click leaves it unchanged.")
+                    }
+                }
+
+                Section {
+                    Label("Go to Camera, then Camera Control", systemImage: "1.circle.fill")
+                    Label(setup == .flashlightAndApp
+                          ? "Under Launch Camera, choose the app to open"
+                          : "Under Launch Camera, choose None", systemImage: "2.circle.fill")
+                    Label(setup == .flashlightAndApp ? "Select Double Click" : "Select Single Click",
+                          systemImage: "3.circle.fill")
+                    Button(action: openCameraControlSettings) {
+                        Label("Open Settings", systemImage: "gearshape.fill")
+                    }
+                } header: {
+                    Text("Set once in iOS Settings")
+                } footer: {
+                    Text("iOS applies this choice. You can change it at any time without activating again.")
                 }
 
                 Section {
@@ -81,6 +127,25 @@ struct CameraTorchView: View {
         }
         if needsRestart { return "Terminus allows one SpringBoard attempt per boot." }
         return "The link lives only in SpringBoard memory. Activate again after a restart. If another tool already used a SpringBoard RemoteCall this boot, restart first."
+    }
+
+    /// The first two links lead straight to the page where iOS allows them.
+    /// iOS 27.2 refuses them for ordinary apps. App-prefs links with a path end
+    /// in the Apps list there, so the last link opens the Settings start page.
+    private func openCameraControlSettings() {
+        open(["settings-navigation://com.apple.Settings.Camera/CAMERA_BUTTON_SETTINGS",
+              "prefs:root=CAMERA&path=CAMERA_BUTTON_SETTINGS",
+              "App-prefs:"][...])
+    }
+
+    private func open(_ links: ArraySlice<String>) {
+        guard let link = links.first, let url = URL(string: link) else {
+            message = "Open Settings, then Camera, then Camera Control."
+            return
+        }
+        openURL(url) { accepted in
+            if !accepted { open(links.dropFirst()) }
+        }
     }
 
     private func refresh() {

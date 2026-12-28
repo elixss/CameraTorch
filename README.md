@@ -2,7 +2,7 @@
 
 Camera Torch gives the iPhone's **Camera Control** button one job: toggle the
 native flashlight. It is a standalone, open-source iOS app with one activation
-button. After activation, Camera and Shortcuts do not open. The link lives in
+button. A double click can optionally open an app. The link lives in
 SpringBoard memory and disappears after a restart; activate again each boot.
 
 ## Compatibility
@@ -19,8 +19,19 @@ version alone. See [Porting to another build](docs/PORTING.md) and
 
 ## Use
 
-1. In iOS **Settings → Camera → Camera Control**, select **None** and **Single
-   Click**. If an app remains assigned, it can open alongside the flashlight.
+1. Choose a behavior in Camera Torch, then tap **Open Settings** and
+   set **Camera → Camera Control** to match. iOS 27.2 does not let ordinary
+   apps link to that page directly:
+
+   | Behavior | Launch Camera | Click |
+   | --- | --- | --- |
+   | Flashlight only | None | Single Click |
+   | Flashlight + app | the app to open on a double click | Double Click |
+
+   iOS counts the clicks and opens the app itself. This can be changed at any
+   time without activating again. With **Flashlight + app**, the flashlight
+   waits 0.45 s for a second click; a double click leaves it unchanged. With
+   **Single Click** it switches at once.
 2. Open **Camera Torch** and tap **Activate Camera Torch**. Keep the app in the
    foreground until the result appears; this can take a few minutes.
 3. Press Camera Control to switch the flashlight on or off, including on the
@@ -69,7 +80,8 @@ details.
 | `Sources/Access/camera_torch_bridge.m` | Boot marker, foreground guard, KRW, worker lifetime and cleanup |
 | `Vendor/terminus/krw/target_profile.m` | Exact kernel exploit profiles in the vendored Terminus engine |
 | `Vendor/terminus/remote/offsets_24a94425.h` | Exact SpringBoard RemoteCall layouts and device/build gate |
-| `Vendor/terminus/remote/camera_flashlight.inc` | Runtime lookup and native flashlight observer |
+| `Vendor/terminus/remote/camera_flashlight.inc` | Runtime lookup, click timing and native flashlight observer |
+| `tests/run-chain-probe.sh` | Mac test of that observer with local calls |
 
 The app's bridge omits unneeded sandbox-token issuance. The tested one-shot
 RemoteCall sequence and cleanup are included here. See
