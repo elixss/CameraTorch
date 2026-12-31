@@ -1,5 +1,10 @@
 # Camera Torch
 
+> [!CAUTION]
+> **Camera Torch is discontinued. Please don't activate version 0.1.0 anymore:** it can freeze the iPhone, which then restarts by itself.
+>
+> The successor is **[CameraClick](https://github.com/elixss/CameraClick)**. It gives one, two and three clicks of Camera Control their own action, the flashlight included, and fixes the cause of that freeze.
+
 Camera Torch gives the iPhone's **Camera Control** button one job: toggle the
 native flashlight. It is a standalone, open-source iOS app with one activation
 button. A double click can optionally open an app. The link lives in
